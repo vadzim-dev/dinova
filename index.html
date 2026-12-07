@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dinova Migrate Hub · Legalizacja pobytu w Warszawie</title>
+<meta name="description" content="Karta pobytu, pobyt stały, obywatelstwo, ochrona międzynarodowa. Maryna Lahovska, Warszawa, Świętokrzyska 18.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green: #1c3a2f;
+  --deep: #12271f;
+  --sage: #e7ebe4;
+  --stone: #f4f2ee;
+  --paper: #ffffff;
+  --ink: #18211d;
+  --mute: #5b6660;
+  --gold: #b48a4e;
+  --line: #dcdfd8;
+  --r: 18px;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--stone); color: var(--ink); font: 16.5px/1.65 Manrope, system-ui, sans-serif; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.05; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 44px); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; border-radius: 999px; border: 1.5px solid var(--green); color: var(--green); background: transparent; font: 600 16px Manrope, sans-serif; text-decoration: none; cursor: pointer; transition: color .35s; }
+.btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--green); transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.6,.05,.2,1); }
+.btn:hover, .btn:active { color: #fff; }
+.btn:hover::before, .btn:active::before { transform: scaleX(1); }
+.btn.fill { background: var(--green); color: #fff; }
+.btn.fill::before { background: var(--gold); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.eye { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: var(--gold); margin-bottom: 18px; }
+.eye::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--stone) 90%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+header.solid { border-color: var(--line); }
+.bar { display: flex; align-items: center; gap: 20px; min-height: 70px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo i { width: 40px; height: 40px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font: 600 19px "Cormorant Garamond", serif; font-style: normal; }
+.logo b { display: block; font: 600 22px/1 "Cormorant Garamond", serif; letter-spacing: .08em; }
+.logo small { display: block; font-size: 10.5px; letter-spacing: .22em; color: var(--mute); margin-top: 3px; }
+nav { display: flex; gap: 26px; margin-left: auto; font-size: 15px; font-weight: 500; }
+nav a { text-decoration: none; position: relative; padding: 6px 0; }
+nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold); transform: scaleX(0); transition: transform .3s; }
+nav a:hover::after { transform: scaleX(1); }
+.lang { display: flex; gap: 2px; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.lang button { border: 0; background: none; font: 600 13px Manrope, sans-serif; color: var(--mute); min-width: 38px; min-height: 36px; border-radius: 999px; cursor: pointer; transition: background .25s, color .25s; }
+.lang button.on { background: var(--green); color: #fff; }
+@media (max-width: 960px) { nav { display: none; } .lang { margin-left: auto; } }
+@media (max-width: 400px) { .logo small { display: none; } .logo b { font-size: 19px; } .lang button { min-width: 33px; } }
+
+.hero { padding: clamp(26px, 5vw, 70px) 0 clamp(50px, 7vw, 100px); }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 70px); align-items: center; }
+.hero h1 { font-size: clamp(42px, 6.4vw, 84px); }
+.hero h1 em { font-style: italic; color: var(--green); }
+.hero p.lead { font-size: 18px; color: var(--mute); max-width: 32em; margin: 22px 0 30px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.trust { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-size: 14px; color: var(--mute); }
+.trust span { display: inline-flex; align-items: center; gap: 8px; }
+.trust span::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.arch { position: relative; justify-self: center; width: min(100%, 440px); }
+.arch .ph { aspect-ratio: 4 / 5; border-radius: 240px 240px var(--r) var(--r); overflow: hidden; background: var(--sage); }
+.arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.arch:hover img { transform: scale(1.04); }
+.arch::before { content: ""; position: absolute; inset: -14px -14px 30px 30px; border: 1px solid var(--gold); border-radius: 250px 250px var(--r) var(--r); z-index: -1; }
+.tag { position: absolute; left: -26px; bottom: 34px; background: var(--paper); border-radius: 14px; padding: 14px 18px; box-shadow: 0 20px 50px -22px rgba(18,39,31,.45); display: flex; gap: 12px; align-items: center; }
+.tag b { font: 700 30px/1 "Cormorant Garamond", serif; color: var(--green); }
+.tag span { font-size: 13px; line-height: 1.35; color: var(--mute); max-width: 130px; }
+.tag2 { left: auto; right: -18px; bottom: auto; top: 46px; }
+.tag2 b { color: var(--gold); font-size: 22px; }
+@media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } .arch { width: min(86%, 380px); margin-top: 10px; } .tag { left: -16px; } .tag2 { right: -12px; } }
+
+.nums { background: var(--green); color: #fff; }
+.nums .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.num { padding: 30px 22px; border-left: 1px solid rgba(255,255,255,.14); }
+.num:first-child { border-left: 0; }
+.num b { display: block; font: 600 clamp(38px, 4.4vw, 56px)/1 "Cormorant Garamond", serif; color: #f3e6cf; }
+.num span { font-size: 14px; opacity: .8; }
+@media (max-width: 760px) { .nums .wrap { grid-template-columns: 1fr 1fr; padding: 0; } .num:nth-child(3) { border-left: 0; } .num:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.14); } .num { padding: 24px 20px; } }
+
+section { padding: clamp(60px, 8vw, 112px) 0; }
+.head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: 40px; }
+.head h2 { font-size: clamp(36px, 4.6vw, 58px); }
+.head p { color: var(--mute); margin: 0; max-width: 30em; justify-self: end; }
+@media (max-width: 760px) { .head { grid-template-columns: 1fr; } .head p { justify-self: start; } }
+
+.svc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+.s { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; transition: border-color .3s, box-shadow .3s; }
+.s:hover { border-color: var(--green); box-shadow: 0 24px 50px -30px rgba(18,39,31,.4); }
+.s summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 52px 1fr 36px; gap: 16px; align-items: center; padding: 22px 22px; }
+.s summary::-webkit-details-marker { display: none; }
+.s .ic { width: 52px; height: 52px; border-radius: 50%; background: var(--sage); color: var(--green); display: grid; place-items: center; transition: background .3s, color .3s; }
+.s:hover .ic, .s[open] .ic { background: var(--green); color: #f3e6cf; }
+.s .ic svg { width: 24px; height: 24px; }
+.s h3 { font-size: 25px; }
+.s small { display: block; color: var(--mute); font-size: 14px; margin-top: 2px; }
+.s .pl { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); position: relative; transition: transform .35s, background .3s; }
+.s .pl::before, .s .pl::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: var(--green); transform: translate(-50%, -50%); }
+.s .pl::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .35s; }
+.s[open] .pl { background: var(--green); transform: rotate(180deg); }
+.s[open] .pl::before { background: #fff; }
+.s[open] .pl::after { transform: translate(-50%, -50%) rotate(0deg); background: #fff; }
+.s .body { padding: 0 22px 24px 90px; color: var(--mute); }
+.s .body ul { margin: 0; padding-left: 18px; }
+.s .body li { margin-bottom: 4px; }
+@media (max-width: 760px) { .svc { grid-template-columns: 1fr; } .s summary { grid-template-columns: 44px 1fr 32px; gap: 14px; padding: 18px; } .s .ic { width: 44px; height: 44px; } .s .pl { width: 32px; height: 32px; } .s .body { padding: 0 18px 20px 18px; } .s h3 { font-size: 23px; } }
+
+.finder { background: var(--deep); color: #eef0ec; border-radius: 28px; padding: clamp(24px, 4vw, 52px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); }
+.finder h2 { font-size: clamp(34px, 4.2vw, 52px); color: #fff; }
+.finder > div > p { color: #b9c4bd; margin: 14px 0 26px; }
+.q { margin-bottom: 22px; }
+.q > span { display: block; font-size: 13px; letter-spacing: .06em; color: var(--gold); font-weight: 700; margin-bottom: 10px; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opts button { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22); background: transparent; color: #eef0ec; font: 500 15px Manrope, sans-serif; cursor: pointer; transition: background .25s, border-color .25s, color .25s; }
+.opts button:hover { border-color: var(--gold); }
+.opts button.on { background: #f3e6cf; color: var(--deep); border-color: #f3e6cf; }
+.res { background: #fff; color: var(--ink); border-radius: 20px; padding: clamp(20px, 3vw, 32px); align-self: start; position: sticky; top: 90px; }
+.res small { color: var(--gold); font-weight: 700; font-size: 13px; letter-spacing: .06em; }
+.res h3 { font-size: 32px; margin: 8px 0 10px; color: var(--green); }
+.res p { color: var(--mute); margin: 0 0 14px; }
+.res ul { margin: 0 0 20px; padding: 0; list-style: none; }
+.res li { padding: 9px 0 9px 28px; border-top: 1px solid var(--line); position: relative; font-size: 15px; }
+.res li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 10px; height: 6px; border-left: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(-45deg); }
+.res .btn { width: 100%; }
+.res .note { font-size: 12.5px; color: var(--mute); margin: 12px 0 0; }
+@media (max-width: 860px) { .finder { grid-template-columns: 1fr; border-radius: 22px; } .res { position: static; } }
+
+.why { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 70px); align-items: center; }
+.why .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.why .pics div { border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sage); }
+.why .pics div:nth-child(2) { margin-top: 40px; }
+.why .pics img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.why .pics div:hover img { transform: scale(1.05); }
+.why h2 { font-size: clamp(36px, 4.6vw, 58px); margin-bottom: 26px; }
+.pts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+.pt { padding: 18px 0; border-top: 1px solid var(--line); }
+.pt b { display: block; font-size: 17px; margin-bottom: 4px; }
+.pt span { color: var(--mute); font-size: 15px; }
+@media (max-width: 860px) { .why { grid-template-columns: 1fr; } .why .pics { order: 2; } }
+@media (max-width: 520px) { .pts { grid-template-columns: 1fr; } }
+
+.promo { background: var(--sage); border-radius: 28px; display: grid; grid-template-columns: 1.2fr .8fr; overflow: hidden; }
+.promo .tx { padding: clamp(26px, 4vw, 52px); }
+.promo h2 { font-size: clamp(32px, 4vw, 50px); }
+.promo p { color: var(--mute); margin: 14px 0 20px; }
+.price { display: flex; align-items: baseline; gap: 10px; margin-bottom: 18px; }
+.price b { font: 700 clamp(48px, 6vw, 72px)/1 "Cormorant Garamond", serif; color: var(--green); }
+.price span { color: var(--mute); }
+.chk { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; padding: 0; list-style: none; }
+.chk li { background: #fff; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; }
+.promo .im { background: var(--green); position: relative; min-height: 260px; }
+.promo .im img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .92; }
+@media (max-width: 860px) { .promo { grid-template-columns: 1fr; border-radius: 22px; } .promo .im { order: -1; min-height: 220px; } }
+
+.steps { counter-reset: s; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.steps li { counter-increment: s; background: var(--paper); border-radius: var(--r); padding: 26px 22px; border: 1px solid var(--line); position: relative; transition: background .35s, color .35s; }
+.steps li::before { content: "0" counter(s); font: 600 44px/1 "Cormorant Garamond", serif; color: var(--gold); display: block; margin-bottom: 16px; }
+.steps li:hover { background: var(--green); color: #fff; }
+.steps li:hover p { color: #c9d3cc; }
+.steps h3 { font-size: 24px; margin-bottom: 6px; }
+.steps p { margin: 0; color: var(--mute); font-size: 15px; transition: color .35s; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+
+.revs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.rv { background: var(--paper); border-radius: var(--r); padding: 26px; border: 1px solid var(--line); display: flex; flex-direction: column; }
+.rv .st { color: var(--gold); letter-spacing: 3px; font-size: 15px; margin-bottom: 12px; }
+.rv p { font: 500 21px/1.35 "Cormorant Garamond", serif; margin: 0 0 18px; flex: 1; }
+.rv span { font-size: 14px; color: var(--mute); }
+.rv span b { color: var(--ink); }
+.rmore { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 24px; color: var(--mute); }
+@media (max-width: 900px) { .revs { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .revs { grid-template-columns: 1fr; } }
+
+.faq { max-width: 820px; }
+.fq { border-top: 1px solid var(--line); }
+.fq:last-child { border-bottom: 1px solid var(--line); }
+.fq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 18px; padding: 22px 0; font: 600 23px/1.2 "Cormorant Garamond", serif; }
+.fq summary::-webkit-details-marker { display: none; }
+.fq summary::after { content: "+"; font: 400 28px/1 Manrope, sans-serif; color: var(--gold); transition: transform .3s; }
+.fq[open] summary::after { transform: rotate(45deg); }
+.fq p { margin: 0 0 22px; color: var(--mute); max-width: 44em; }
+
+.contact { background: var(--green); color: #eef0ec; }
+.contact .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 70px); }
+.contact h2 { font-size: clamp(38px, 5vw, 64px); color: #fff; }
+.contact p { color: #c3cec7; margin: 16px 0 28px; max-width: 30em; }
+.contact .btn { border-color: #f3e6cf; color: #f3e6cf; }
+.contact .btn::before { background: #f3e6cf; }
+.contact .btn:hover, .contact .btn:active { color: var(--green); }
+.contact .btn.fill { background: #f3e6cf; color: var(--green); }
+.contact .btn.fill::before { background: #fff; }
+.card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 22px; padding: 26px; }
+.row { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.12); font-size: 15.5px; }
+.row:first-child { border-top: 0; padding-top: 0; }
+.row > span { color: #9fb0a6; }
+.row a { text-decoration: none; font-weight: 600; }
+.row a:hover { color: #f3e6cf; }
+.open { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(243,230,207,.12); margin-top: 6px; }
+.open i { width: 8px; height: 8px; border-radius: 50%; background: #e0a36b; }
+.open.yes i { background: #7fd39a; }
+@media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; } .row { grid-template-columns: 1fr; gap: 2px; } }
+
+footer { background: var(--deep); color: #8fa097; font-size: 14px; padding: 26px 0 110px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+footer a { text-decoration: none; }
+.dock { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; display: none; gap: 8px; padding: 8px; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 999px; box-shadow: 0 16px 40px -14px rgba(18,39,31,.5); }
+.dock .btn { flex: 1; min-height: 48px; padding: 0 12px; font-size: 15px; }
+@media (max-width: 860px) { .dock { display: flex; } }
+@media (min-width: 861px) { footer { padding-bottom: 26px; } }
+.fab { position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 62px; height: 62px; border-radius: 50%; background: var(--green); color: #f3e6cf; display: grid; place-items: center; box-shadow: 0 16px 36px -12px rgba(18,39,31,.6); transition: background .3s; }
+.fab:hover { background: var(--gold); color: #fff; }
+.fab svg { width: 28px; height: 28px; }
+@media (max-width: 860px) { .fab { display: none; } }
+.rev-in { opacity: 0; transform: translateY(22px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); }
+.rev-in.on { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8.5" cy="11" r="2.2"/><path d="M5 16c.7-1.6 2-2.3 3.5-2.3S11.3 14.4 12 16M14.5 10h4.5M14.5 13h3"/></g></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></g></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h13l-2 4 2 4H5"/></g></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></g></symbol>
+  <symbol id="scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 4v16M6 20h12M5 8h14"/><path d="m5 8-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/></g></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></g></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></g></symbol>
+  <symbol id="ring" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="m10 4 2-2 2 2"/></g></symbol>
+</svg>
+
+<header id="hdr">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Dinova Migrate Hub"><i>D</i><span><b>DINOVA</b><small>MIGRATE HUB</small></span></a>
+    <nav>
+      <a href="#uslugi" data-t="n1">Usługi</a>
+      <a href="#sciezka" data-t="n2">Dobierz dokument</a>
+      <a href="#najem" data-t="n3">Najem okazjonalny</a>
+      <a href="#opinie" data-t="n4">Opinie</a>
+      <a href="#kontakt" data-t="n5">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="pl" class="on">PL</button>
+      <button type="button" data-l="uk">UA</button>
+      <button type="button" data-l="ru">RU</button>
+      <button type="button" data-l="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eye" data-t="e0">Legalizacja pobytu w Polsce</div>
+        <h1><span data-t="h1a">Karta pobytu</span> <em data-t="h1b">bez stresu</em> <span data-t="h1c">i zbędnych wizyt w urzędzie</span></h1>
+        <p class="lead" data-t="lead">Prowadzę sprawę od pierwszej konsultacji aż do odbioru karty. Mówię po polsku, ukraińsku i rosyjsku, a każdy krok wyjaśniam prosto i na spokojnie.</p>
+        <div class="cta">
+          <a class="btn fill" href="https://wa.me/48727832000" target="_blank" rel="noopener" data-wa><svg><use href="#wa"/></svg><span data-t="c1">Napisz na WhatsApp</span></a>
+          <a class="btn" href="#sciezka" data-t="c2">Jaki dokument mi pasuje?</a>
+        </div>
+        <div class="trust"><span data-t="tr1">Oficjalna umowa</span><span data-t="tr2">Płatność w ratach</span><span data-t="tr3">Zniżki dla rodzin</span></div>
+      </div>
+      <div class="arch">
+        <div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc-MgNW-O5Hlu9g4dfdzNda7zShPYHn5zee1qd9xTcg2i_XMuO-jRNn3E1-bL-SMNk845WkPIT-0c6xB7lg-U6UDtZUmqw4LxG1PbzwUJROToZ1KbN_ZymNW9eFEuLS-zX-zRB8fffpF1zq=w900-k-no" alt="Maryna Lahovska w biurze Dinova Migrate Hub" fetchpriority="high"></div>
+        <div class="tag"><b>5.0</b><span data-t="tg1">ocena w Google, 12 opinii</span></div>
+        <div class="tag tag2"><b>Maryna</b><span data-t="tg2">Lahovska, założycielka</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="nums"><div class="wrap">
+    <div class="num rev-in"><b>9</b><span data-t="u1">lat doświadczenia</span></div>
+    <div class="num rev-in"><b>1000+</b><span data-t="u2">klientów</span></div>
+    <div class="num rev-in"><b>0</b><span data-t="u3">odmów w prowadzonych sprawach</span></div>
+    <div class="num rev-in"><b>3</b><span data-t="u4">języki: PL · UA · RU</span></div>
+  </div></div>
+
+  <section id="uslugi">
+    <div class="wrap">
+      <div class="head"><div><div class="eye" data-t="e1">Usługi</div><h2 data-t="sh">W czym pomagam</h2></div><p data-t="sp">Pełne prowadzenie sprawy „pod klucz” albo tylko pomoc w wybranym etapie. Kliknij usługę, żeby zobaczyć szczegóły.</p></div>
+      <div class="svc">
+        <details class="s rev-in" open><summary><span class="ic"><svg><use href="#card"/></svg></span><span><h3 data-t="a1">Karta pobytu</h3><small data-t="a1s">praca, biznes, łączenie z rodziną, status UKR</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a1a">Na podstawie pracy lub działalności gospodarczej</li><li data-t="a1b">Dla osób ze statusem UKR i bez niego</li><li data-t="a1c">Łączenie z rodziną, studia i inne podstawy</li><li data-t="a1d">Kompletujemy dokumenty, piszemy wniosek, przygotowujemy do wizyty</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#home"/></svg></span><span><h3 data-t="a2">Pobyt stały i rezydent UE</h3><small data-t="a2s">karta stałego pobytu, rezydent długoterminowy</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a2a">Sprawdzamy, czy spełniasz warunki i od kiedy liczy się staż</li><li data-t="a2b">Pomagamy zebrać dowody pobytu i dochodu</li><li data-t="a2c">Wniosek i komplet dokumentów bez poprawek</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#flag"/></svg></span><span><h3 data-t="a3">Obywatelstwo polskie</h3><small data-t="a3s">nadanie i uznanie za obywatela</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a3a">Dobór właściwej ścieżki do Twojej sytuacji</li><li data-t="a3b">Lista dokumentów, tłumaczenia, wniosek</li><li data-t="a3c">Wsparcie aż do decyzji</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#shield"/></svg></span><span><h3 data-t="a4">Ochrona międzynarodowa</h3><small data-t="a4s">wnioski i dalsze kroki</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a4a">Konsultacja i przygotowanie wniosku</li><li data-t="a4b">Wyjaśniamy prawa i obowiązki na każdym etapie</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#scale"/></svg></span><span><h3 data-t="a5">Odwołania od decyzji</h3><small data-t="a5s">gdy przyszła odmowa</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a5a">Analizujemy decyzję i terminy</li><li data-t="a5b">Przygotowujemy odwołanie z uzasadnieniem</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#key"/></svg></span><span><h3 data-t="a6">Najem okazjonalny</h3><small data-t="a6s">adres i oświadczenie u notariusza</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a6a">Oświadczenie o wyrażeniu zgody, poświadczone notarialnie</li><li data-t="a6b">Gotowe w ciągu 1 godziny, bez przedpłaty</li><li data-t="a6c">Wysyłka InPost w całej Polsce</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#doc"/></svg></span><span><h3 data-t="a7">Rozlaminowanie dokumentów</h3><small data-t="a7s">np. akty urodzenia i ślubu</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a7a">Ostrożne zdjęcie laminatu, dokument zostaje czytelny</li><li data-t="a7b">Zwykle w ciągu jednej wizyty</li></ul></div></details>
+        <details class="s rev-in"><summary><span class="ic"><svg><use href="#ring"/></svg></span><span><h3 data-t="a8">Ślub w Polsce i CUKR</h3><small data-t="a8s">dokumenty do USC i sądu, CUKR</small></span><span class="pl"></span></summary><div class="body"><ul><li data-t="a8a">Instrukcja krok po kroku i pomoc z wnioskiem do sądu</li><li data-t="a8b">Karta pobytu CUKR dla obywateli Ukrainy</li></ul></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="sciezka" style="padding-top:0">
+    <div class="wrap">
+      <div class="finder rev-in">
+        <div>
+          <div class="eye" data-t="e2">Sprawdź w 20 sekund</div>
+          <h2 data-t="fh">Jaki dokument jest dla Ciebie?</h2>
+          <p data-t="fp">Odpowiedz na dwa pytania, a zobaczysz, od czego zacząć. Szczegóły sprawdzę z Tobą na konsultacji.</p>
+          <div class="q"><span data-t="q1">CEL POBYTU</span><div class="opts" id="o1"></div></div>
+          <div class="q"><span data-t="q2">ILE CZASU JESTEŚ W POLSCE</span><div class="opts" id="o2"></div></div>
+        </div>
+        <div class="res" aria-live="polite">
+          <small data-t="rk">WSTĘPNA PODPOWIEDŹ</small>
+          <h3 id="rt"></h3>
+          <p id="rp"></p>
+          <ul id="rl"></ul>
+          <a class="btn fill" id="rb" href="https://wa.me/48727832000" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="rbt">Wyślij to Marynie</span></a>
+          <p class="note" data-t="rn">To orientacyjna podpowiedź, a nie porada prawna. Ostateczną decyzję podejmujemy po analizie Twoich dokumentów.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap why">
+      <div class="pics rev-in">
+        <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TOBKQ_3dUlcuaAcWu4YiYzRwHrTOeXgTXPbL7xCLxY0q21NKt2IQDJ73kgp41vO8l5gHLhdLBBjBHBWW4-NzlxjzGj99RSamPwreVQaqf09XX-2zm8HsZJ74QlbJj-2Kak4ReBqeSHKgOA=w700-k-no" alt="" loading="lazy"></div>
+        <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THCjQSQ5C8OkNY0jrTUO33xwpZ-TfUHrXMCj0kOd93fs-BIpZiX-fxaqI49fmCC01LfWD45AWjZGnvg-VT6BFoQCIqJdp8T09HOJMmPT6SrycMVepufz38lG-Iz4o3yLVlYi6dZ93xVt3H=w700-k-no" alt="" loading="lazy"></div>
+      </div>
+      <div class="rev-in">
+        <div class="eye" data-t="e3">Dlaczego Dinova</div>
+        <h2 data-t="wh">Klienci wychodzą z kartą, a nie z listą poprawek</h2>
+        <div class="pts">
+          <div class="pt"><b data-t="w1">Pełne lub częściowe wsparcie</b><span data-t="w1s">Wybierasz, czy prowadzimy całą sprawę, czy tylko trudny etap.</span></div>
+          <div class="pt"><b data-t="w2">Oficjalna umowa</b><span data-t="w2s">Zakres i cena są zapisane, bez niespodzianek.</span></div>
+          <div class="pt"><b data-t="w3">Płatność w ratach</b><span data-t="w3s">Nie musisz płacić całej kwoty od razu.</span></div>
+          <div class="pt"><b data-t="w4">Zniżki</b><span data-t="w4s">Dla rodzin, dzieci, studentów i grup.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="najem" style="padding-top:0">
+    <div class="wrap">
+      <div class="promo rev-in">
+        <div class="tx">
+          <div class="eye" data-t="e4">Najem okazjonalny</div>
+          <h2 data-t="ph">Oświadczenie o wyrażeniu zgody w 1 godzinę</h2>
+          <p data-t="pp">Potrzebny do umowy najmu okazjonalnego: adres zastępczy, poświadczony notarialnie.</p>
+          <div class="price"><b>275 zł</b><span data-t="pr">z notariuszem</span></div>
+          <ul class="chk"><li data-t="k1">Bez pośredników</li><li data-t="k2">Bez przedpłaty</li><li data-t="k3">Gotowe w 1 godzinę</li><li data-t="k4">InPost 12 zł</li></ul>
+          <a class="btn fill" href="https://wa.me/48727832000" target="_blank" rel="noopener" data-wa2><svg><use href="#wa"/></svg><span data-t="pb">Zamów oświadczenie</span></a>
+        </div>
+        <div class="im"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc-MgNW-O5Hlu9g4dfdzNda7zShPYHn5zee1qd9xTcg2i_XMuO-jRNn3E1-bL-SMNk845WkPIT-0c6xB7lg-U6UDtZUmqw4LxG1PbzwUJROToZ1KbN_ZymNW9eFEuLS-zX-zRB8fffpF1zq=w800-k-no" alt="" loading="lazy" style="object-position:50% 60%"></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><div><div class="eye" data-t="e5">Jak pracujemy</div><h2 data-t="sth">Od konsultacji do karty w ręku</h2></div><p data-t="stp">Wiesz, co dzieje się z Twoją sprawą na każdym etapie.</p></div>
+      <ol class="steps">
+        <li class="rev-in"><h3 data-t="s1">Konsultacja</h3><p data-t="s1p">Opowiadasz swoją sytuację, dobieramy podstawę pobytu.</p></li>
+        <li class="rev-in"><h3 data-t="s2">Lista dokumentów</h3><p data-t="s2p">Dostajesz dokładną listę, rozmiary plików i kwoty opłat.</p></li>
+        <li class="rev-in"><h3 data-t="s3">Złożenie wniosku</h3><p data-t="s3p">Składamy komplet od razu poprawny, bez wezwań do uzupełnienia.</p></li>
+        <li class="rev-in"><h3 data-t="s4">Odbiór karty</h3><p data-t="s4p">Jesteśmy z Tobą aż do odbioru plastikowej karty.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="opinie" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><div><div class="eye" data-t="e6">Opinie z Google</div><h2 data-t="oh">Co mówią klienci</h2></div><p data-t="op">Fragmenty opinii, przetłumaczone i skrócone.</p></div>
+      <div class="revs">
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r1">Karty pobytu dla całej rodziny. Wszystkie terminy dotrzymane, wsparcie aż do odbioru karty.</p><span><b>Oleksii B.</b></span></div>
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r2">Wszystko jasne: lista dokumentów, rozmiary plików, opłaty i jak złożyć wniosek.</p><span><b>Valeriia Sh.</b></span></div>
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r3">Prawdziwa profesjonalistka. Wszystko wyjaśni i dosłownie poprowadzi za rękę.</p><span><b>Olha Yu.</b></span></div>
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r4">Pomoc przy ślubie w Polsce, krok po kroku, razem z wnioskiem do sądu.</p><span><b>Eduard S.</b></span></div>
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r5">Jestem wybredna i podejrzliwa, długo szukałam kogoś, kto zna wszystkie niuanse. Jestem bardzo zadowolona.</p><span><b>Luba K.</b></span></div>
+        <div class="rv rev-in"><div class="st">★★★★★</div><p data-t="r6">Najem okazjonalny: szybko i profesjonalnie. Polecam.</p><span><b>Anton V.</b></span></div>
+      </div>
+      <div class="rmore"><a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJ4azKInzNHkcRLqRcm4shQAA" target="_blank" rel="noopener" data-t="oa">Wszystkie opinie w Google</a><span data-t="ob">5.0 · 12 opinii</span></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap faq">
+      <div class="eye" data-t="e7">Pytania</div>
+      <h2 style="font-size:clamp(36px,4.6vw,58px);margin-bottom:26px" data-t="fqh">Najczęstsze pytania</h2>
+      <details class="fq"><summary data-t="f1">Czy mogę skorzystać tylko z części usług?</summary><p data-t="f1a">Tak. Możemy poprowadzić całą sprawę albo tylko sprawdzić dokumenty, przygotować wniosek czy pomóc przed wizytą w urzędzie.</p></details>
+      <details class="fq"><summary data-t="f2">W jakich językach mogę się konsultować?</summary><p data-t="f2a">Po polsku, ukraińsku i rosyjsku, w biurze, przez telefon lub na WhatsApp.</p></details>
+      <details class="fq"><summary data-t="f3">Czy mogę zapłacić w ratach?</summary><p data-t="f3a">Tak, płatność można rozłożyć na części. Szczegóły ustalamy w umowie.</p></details>
+      <details class="fq"><summary data-t="f4">Pracuję na B2B, czy to przeszkoda?</summary><p data-t="f4a">Nie. Pomagamy także osobom prowadzącym działalność, ważne jest, żeby dokumenty były od początku przygotowane poprawnie.</p></details>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap">
+      <div>
+        <div class="eye" data-t="e8">Kontakt</div>
+        <h2 data-t="kh">Opisz swoją sytuację, odpiszę z planem</h2>
+        <p data-t="kp">Napisz, czego dotyczy sprawa i w jakim mieście jesteś. Odpowiadam w godzinach pracy najszybciej, jak to możliwe.</p>
+        <div class="cta">
+          <a class="btn fill" href="https://wa.me/48727832000" target="_blank" rel="noopener" data-wa><svg><use href="#wa"/></svg><span data-t="c1">Napisz na WhatsApp</span></a>
+          <a class="btn" href="tel:+48727832000"><svg><use href="#ph"/></svg>727 832 000</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row"><span data-t="k_a">Telefon</span><div><a href="tel:+48727832000">+48 727 832 000</a><br><a href="tel:+48722764124">+48 722 764 124</a><br><a href="tel:+48570090192">+48 570 090 192</a></div></div>
+        <div class="row"><span data-t="k_b">Biuro</span><div><a href="https://www.google.com/maps/place/?q=place_id:ChIJ4azKInzNHkcRLqRcm4shQAA" target="_blank" rel="noopener">ul. Świętokrzyska 18, Warszawa</a></div></div>
+        <div class="row"><span data-t="k_c">Godziny</span><div><span data-t="k_cv">pon.–pt. 9:00–17:00</span><br><span class="open" id="open"><i></i><span id="openT"></span></span></div></div>
+        <div class="row"><span>Instagram</span><div><a href="https://www.instagram.com/dinova_migrate_hub/" target="_blank" rel="noopener">@dinova_migrate_hub</a></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Dinova Migrate Hub · Maryna Lahovska</span><span data-t="ft">Legalizacja pobytu · Warszawa</span></div></footer>
+
+<a class="fab" href="https://wa.me/48727832000" target="_blank" rel="noopener" aria-label="WhatsApp" data-wa><svg><use href="#wa"/></svg></a>
+<div class="dock">
+  <a class="btn" href="tel:+48727832000"><svg><use href="#ph"/></svg><span data-t="dc">Zadzwoń</span></a>
+  <a class="btn fill" href="https://wa.me/48727832000" target="_blank" rel="noopener" data-wa><svg><use href="#wa"/></svg>WhatsApp</a>
+</div>
+
+<script>
+{
+  const T = {
+    uk: {
+      n1: 'Послуги', n2: 'Підібрати документ', n3: 'Найм оказійний', n4: 'Відгуки', n5: 'Контакт',
+      e0: 'Легалізація перебування в Польщі', h1a: 'Карта побиту', h1b: 'без стресу', h1c: 'і зайвих візитів в уженд',
+      lead: 'Веду справу від першої консультації до отримання карти. Говорю польською, українською та російською, кожен крок пояснюю просто й спокійно.',
+      c1: 'Написати у WhatsApp', c2: 'Який документ мені підходить?', tr1: 'Офіційний договір', tr2: 'Оплата частинами', tr3: 'Знижки для сімей',
+      tg1: 'оцінка в Google, 12 відгуків', tg2: 'Лаговська, засновниця',
+      u1: 'років досвіду', u2: 'клієнтів', u3: 'відмов у справах, які ми вели', u4: 'мови: PL · UA · RU',
+      e1: 'Послуги', sh: 'З чим я допомагаю', sp: 'Повний супровід «під ключ» або допомога лише на окремому етапі. Натисніть послугу, щоб побачити деталі.',
+      a1: 'Карта побиту', a1s: 'робота, бізнес, возз’єднання з сім’єю, статус UKR', a1a: 'На підставі роботи або власної діяльності', a1b: 'Для людей зі статусом UKR і без нього', a1c: 'Возз’єднання з сім’єю, навчання та інші підстави', a1d: 'Збираємо документи, пишемо заяву, готуємо до візиту',
+      a2: 'Сталий побит і резидент ЄС', a2s: 'карта сталого побиту, довгостроковий резидент', a2a: 'Перевіряємо, чи виконуєте умови і звідки рахується стаж', a2b: 'Допомагаємо зібрати докази перебування і доходу', a2c: 'Заява і комплект документів без виправлень',
+      a3: 'Польське громадянство', a3s: 'надання та визнання громадянином', a3a: 'Підбір правильного шляху під вашу ситуацію', a3b: 'Список документів, переклади, заява', a3c: 'Супровід до рішення',
+      a4: 'Міжнародний захист', a4s: 'заяви та подальші кроки', a4a: 'Консультація і підготовка заяви', a4b: 'Пояснюємо права й обов’язки на кожному етапі',
+      a5: 'Оскарження рішень', a5s: 'якщо прийшла відмова', a5a: 'Аналізуємо рішення і строки', a5b: 'Готуємо апеляцію з обґрунтуванням',
+      a6: 'Найм оказійний', a6s: 'адреса і заява у нотаріуса', a6a: 'Заява про згоду, засвідчена нотаріально', a6b: 'Готово протягом 1 години, без передоплати', a6c: 'Відправка InPost по всій Польщі',
+      a7: 'Розламінування документів', a7s: 'напр. свідоцтва про народження і шлюб', a7a: 'Обережно знімаємо ламінат, документ залишається читабельним', a7b: 'Зазвичай за один візит',
+      a8: 'Шлюб у Польщі та CUKR', a8s: 'документи до USC і суду, CUKR', a8a: 'Інструкція крок за кроком і допомога із заявою до суду', a8b: 'Карта побиту CUKR для громадян України',
+      e2: 'Перевірте за 20 секунд', fh: 'Який документ для вас?', fp: 'Дайте відповідь на два питання і побачите, з чого почати. Деталі перевірю з вами на консультації.',
+      q1: 'МЕТА ПЕРЕБУВАННЯ', q2: 'СКІЛЬКИ ВИ В ПОЛЬЩІ', rk: 'ПОПЕРЕДНЯ ПІДКАЗКА', rbt: 'Надіслати Марині', rn: 'Це орієнтовна підказка, а не юридична консультація. Остаточне рішення приймаємо після аналізу ваших документів.',
+      e3: 'Чому Dinova', wh: 'Клієнти виходять з картою, а не зі списком виправлень',
+      w1: 'Повний або частковий супровід', w1s: 'Ви обираєте, чи ведемо всю справу, чи лише складний етап.', w2: 'Офіційний договір', w2s: 'Обсяг і ціна записані, без сюрпризів.', w3: 'Оплата частинами', w3s: 'Не потрібно платити всю суму одразу.', w4: 'Знижки', w4s: 'Для сімей, дітей, студентів і груп.',
+      e4: 'Найм оказійний', ph: 'Заява про згоду за 1 годину', pp: 'Потрібна для договору оказійного найму: запасна адреса, засвідчена нотаріально.', pr: 'з нотаріусом', k1: 'Без посередників', k2: 'Без передоплати', k3: 'Готово за 1 годину', k4: 'InPost 12 zł', pb: 'Замовити заяву',
+      e5: 'Як ми працюємо', sth: 'Від консультації до карти в руках', stp: 'Ви знаєте, що відбувається з вашою справою на кожному етапі.',
+      s1: 'Консультація', s1p: 'Розповідаєте свою ситуацію, підбираємо підставу перебування.', s2: 'Список документів', s2p: 'Отримуєте точний список, розміри файлів і суми оплат.', s3: 'Подача заяви', s3p: 'Подаємо одразу правильний комплект, без викликів на доповнення.', s4: 'Отримання карти', s4p: 'Ми з вами до отримання пластикової карти.',
+      e6: 'Відгуки з Google', oh: 'Що кажуть клієнти', op: 'Фрагменти відгуків, скорочені.',
+      r1: 'Карти побиту для всієї сім’ї. Усі строки дотримано, супровід до отримання карти.', r2: 'Все зрозуміло: список документів, розміри файлів, оплати і як подати заяву.', r3: 'Справжній професіонал. Все пояснить і буквально проведе за руку.', r4: 'Допомога зі шлюбом у Польщі, крок за кроком, разом із заявою до суду.', r5: 'Я прискіплива і підозріла, довго шукала того, хто знає всі нюанси. Дуже задоволена.', r6: 'Оказійний найм: швидко і професійно. Рекомендую.',
+      oa: 'Усі відгуки в Google', ob: '5.0 · 12 відгуків',
+      e7: 'Питання', fqh: 'Часті питання',
+      f1: 'Чи можна скористатися лише частиною послуг?', f1a: 'Так. Можемо вести всю справу або лише перевірити документи, підготувати заяву чи допомогти перед візитом в уженд.',
+      f2: 'Якими мовами можна консультуватися?', f2a: 'Польською, українською та російською, в офісі, телефоном або у WhatsApp.',
+      f3: 'Чи можна оплатити частинами?', f3a: 'Так, оплату можна розділити на частини. Деталі прописуємо в договорі.',
+      f4: 'Я працюю на B2B, це проблема?', f4a: 'Ні. Ми допомагаємо і підприємцям, головне, щоб документи з самого початку були підготовлені правильно.',
+      e8: 'Контакт', kh: 'Опишіть свою ситуацію, відповім з планом', kp: 'Напишіть, чого стосується справа і в якому місті ви перебуваєте. Відповідаю в робочий час якнайшвидше.',
+      k_a: 'Телефон', k_b: 'Офіс', k_c: 'Години', k_cv: 'пн–пт 9:00–17:00', ft: 'Легалізація перебування · Варшава', dc: 'Подзвонити'
+    },
+    ru: {
+      n1: 'Услуги', n2: 'Подобрать документ', n3: 'Найм оказиональный', n4: 'Отзывы', n5: 'Контакт',
+      e0: 'Легализация пребывания в Польше', h1a: 'Карта побыту', h1b: 'без стресса', h1c: 'и лишних визитов в ужонд',
+      lead: 'Веду дело от первой консультации до получения карты. Говорю на польском, украинском и русском, каждый шаг объясняю просто и спокойно.',
+      c1: 'Написать в WhatsApp', c2: 'Какой документ мне подходит?', tr1: 'Официальный договор', tr2: 'Оплата частями', tr3: 'Скидки для семей',
+      tg1: 'оценка в Google, 12 отзывов', tg2: 'Лаговская, основательница',
+      u1: 'лет опыта', u2: 'клиентов', u3: 'отказов в делах, которые мы вели', u4: 'языка: PL · UA · RU',
+      e1: 'Услуги', sh: 'С чем я помогаю', sp: 'Полное сопровождение «под ключ» или помощь только на отдельном этапе. Нажмите на услугу, чтобы увидеть детали.',
+      a1: 'Карта побыту', a1s: 'работа, бизнес, воссоединение с семьёй, статус UKR', a1a: 'На основании работы или своего бизнеса', a1b: 'Для людей со статусом UKR и без него', a1c: 'Воссоединение с семьёй, учёба и другие основания', a1d: 'Собираем документы, пишем заявление, готовим к визиту',
+      a2: 'Сталый побыт и резидент ЕС', a2s: 'карта сталого побыту, долгосрочный резидент', a2a: 'Проверяем, выполняете ли условия и откуда считается стаж', a2b: 'Помогаем собрать доказательства пребывания и дохода', a2c: 'Заявление и комплект документов без исправлений',
+      a3: 'Польское гражданство', a3s: 'предоставление и признание гражданином', a3a: 'Подбор правильного пути под вашу ситуацию', a3b: 'Список документов, переводы, заявление', a3c: 'Сопровождение до решения',
+      a4: 'Международная защита', a4s: 'заявления и дальнейшие шаги', a4a: 'Консультация и подготовка заявления', a4b: 'Объясняем права и обязанности на каждом этапе',
+      a5: 'Обжалование решений', a5s: 'если пришёл отказ', a5a: 'Анализируем решение и сроки', a5b: 'Готовим апелляцию с обоснованием',
+      a6: 'Найм оказиональный', a6s: 'адрес и заявление у нотариуса', a6a: 'Заявление о согласии, заверенное нотариально', a6b: 'Готово в течение 1 часа, без предоплаты', a6c: 'Отправка InPost по всей Польше',
+      a7: 'Разламинирование документов', a7s: 'напр. свидетельства о рождении и браке', a7a: 'Аккуратно снимаем ламинат, документ остаётся читаемым', a7b: 'Обычно за один визит',
+      a8: 'Брак в Польше и CUKR', a8s: 'документы в USC и суд, CUKR', a8a: 'Инструкция шаг за шагом и помощь с заявлением в суд', a8b: 'Карта побыту CUKR для граждан Украины',
+      e2: 'Проверьте за 20 секунд', fh: 'Какой документ для вас?', fp: 'Ответьте на два вопроса и увидите, с чего начать. Детали проверю с вами на консультации.',
+      q1: 'ЦЕЛЬ ПРЕБЫВАНИЯ', q2: 'СКОЛЬКО ВЫ В ПОЛЬШЕ', rk: 'ПРЕДВАРИТЕЛЬНАЯ ПОДСКАЗКА', rbt: 'Отправить Марине', rn: 'Это ориентировочная подсказка, а не юридическая консультация. Окончательное решение принимаем после анализа ваших документов.',
+      e3: 'Почему Dinova', wh: 'Клиенты уходят с картой, а не со списком исправлений',
+      w1: 'Полное или частичное сопровождение', w1s: 'Вы выбираете, ведём ли мы всё дело или только сложный этап.', w2: 'Официальный договор', w2s: 'Объём и цена записаны, без сюрпризов.', w3: 'Оплата частями', w3s: 'Не нужно платить всю сумму сразу.', w4: 'Скидки', w4s: 'Для семей, детей, студентов и групп.',
+      e4: 'Найм оказиональный', ph: 'Заявление о согласии за 1 час', pp: 'Нужно для договора оказионального найма: запасной адрес, заверенный нотариально.', pr: 'с нотариусом', k1: 'Без посредников', k2: 'Без предоплаты', k3: 'Готово за 1 час', k4: 'InPost 12 zł', pb: 'Заказать заявление',
+      e5: 'Как мы работаем', sth: 'От консультации до карты в руках', stp: 'Вы знаете, что происходит с вашим делом на каждом этапе.',
+      s1: 'Консультация', s1p: 'Рассказываете свою ситуацию, подбираем основание пребывания.', s2: 'Список документов', s2p: 'Получаете точный список, размеры файлов и суммы оплат.', s3: 'Подача заявления', s3p: 'Подаём сразу правильный комплект, без вызовов на дополнение.', s4: 'Получение карты', s4p: 'Мы с вами до получения пластиковой карты.',
+      e6: 'Отзывы из Google', oh: 'Что говорят клиенты', op: 'Фрагменты отзывов, сокращённые.',
+      r1: 'Карты побыту для всей семьи. Все сроки соблюдены, сопровождение до получения карты.', r2: 'Всё понятно: список документов, размеры файлов, оплаты и как подать заявление.', r3: 'Настоящий профессионал. Всё объяснит и буквально проведёт за руку.', r4: 'Помощь с браком в Польше, шаг за шагом, вместе с заявлением в суд.', r5: 'Я придирчивая и подозрительная, долго искала того, кто знает все нюансы. Очень довольна.', r6: 'Оказиональный найм: быстро и профессионально. Рекомендую.',
+      oa: 'Все отзывы в Google', ob: '5.0 · 12 отзывов',
+      e7: 'Вопросы', fqh: 'Частые вопросы',
+      f1: 'Можно воспользоваться только частью услуг?', f1a: 'Да. Можем вести всё дело или только проверить документы, подготовить заявление или помочь перед визитом в ужонд.',
+      f2: 'На каких языках можно консультироваться?', f2a: 'На польском, украинском и русском, в офисе, по телефону или в WhatsApp.',
+      f3: 'Можно оплатить частями?', f3a: 'Да, оплату можно разделить на части. Детали прописываем в договоре.',
+      f4: 'Я работаю на B2B, это проблема?', f4a: 'Нет. Мы помогаем и предпринимателям, главное, чтобы документы с самого начала были подготовлены правильно.',
+      e8: 'Контакт', kh: 'Опишите свою ситуацию, отвечу с планом', kp: 'Напишите, чего касается дело и в каком городе вы находитесь. Отвечаю в рабочее время как можно быстрее.',
+      k_a: 'Телефон', k_b: 'Офис', k_c: 'Часы', k_cv: 'пн–пт 9:00–17:00', ft: 'Легализация пребывания · Варшава', dc: 'Позвонить'
+    },
+    en: {
+      n1: 'Services', n2: 'Find your document', n3: 'Occasional lease', n4: 'Reviews', n5: 'Contact',
+      e0: 'Residence legalisation in Poland', h1a: 'Your residence card', h1b: 'without stress', h1c: 'or endless office visits',
+      lead: 'I handle your case from the first consultation until you collect your card. I speak Polish, Ukrainian and Russian and explain every step clearly and calmly.',
+      c1: 'Message on WhatsApp', c2: 'Which document fits me?', tr1: 'Official contract', tr2: 'Pay in instalments', tr3: 'Family discounts',
+      tg1: 'Google rating, 12 reviews', tg2: 'Lahovska, founder',
+      u1: 'years of experience', u2: 'clients', u3: 'refusals in the cases we handled', u4: 'languages: PL · UA · RU',
+      e1: 'Services', sh: 'How I can help', sp: 'Full turnkey support or help with just one stage. Tap a service to see the details.',
+      a1: 'Residence card', a1s: 'work, business, family reunion, UKR status', a1a: 'Based on employment or your own business', a1b: 'For people with and without UKR status', a1c: 'Family reunion, studies and other grounds', a1d: 'We gather documents, write the application and prepare you for the visit',
+      a2: 'Permanent residence and EU resident', a2s: 'permanent residence card, long-term EU resident', a2a: 'We check whether you qualify and how your stay is counted', a2b: 'We help collect proof of stay and income', a2c: 'An application and document set with no corrections needed',
+      a3: 'Polish citizenship', a3s: 'granting and recognition', a3a: 'Choosing the right route for your situation', a3b: 'Document list, translations, application', a3c: 'Support until the decision',
+      a4: 'International protection', a4s: 'applications and next steps', a4a: 'Consultation and application preparation', a4b: 'We explain your rights and duties at every stage',
+      a5: 'Appeals', a5s: 'when you received a refusal', a5a: 'We review the decision and deadlines', a5b: 'We prepare a reasoned appeal',
+      a6: 'Occasional lease', a6s: 'address and notarised statement', a6a: 'Consent statement, notarised', a6b: 'Ready within 1 hour, no prepayment', a6c: 'InPost delivery across Poland',
+      a7: 'Document de-lamination', a7s: 'e.g. birth and marriage certificates', a7a: 'We carefully remove the lamination and keep the document readable', a7b: 'Usually in one visit',
+      a8: 'Marriage in Poland and CUKR', a8s: 'documents for the registry office and court, CUKR', a8a: 'Step-by-step guidance and help with the court application', a8b: 'CUKR residence card for Ukrainian citizens',
+      e2: 'Check in 20 seconds', fh: 'Which document is right for you?', fp: 'Answer two questions to see where to start. I will check the details with you during the consultation.',
+      q1: 'PURPOSE OF STAY', q2: 'HOW LONG YOU HAVE BEEN IN POLAND', rk: 'INITIAL SUGGESTION', rbt: 'Send this to Maryna', rn: 'This is an initial suggestion, not legal advice. The final decision is made after reviewing your documents.',
+      e3: 'Why Dinova', wh: 'Clients leave with a card, not a list of corrections',
+      w1: 'Full or partial support', w1s: 'You choose whether we handle the whole case or just the hard part.', w2: 'Official contract', w2s: 'Scope and price in writing, no surprises.', w3: 'Instalments', w3s: 'No need to pay the full amount at once.', w4: 'Discounts', w4s: 'For families, children, students and groups.',
+      e4: 'Occasional lease', ph: 'Consent statement in 1 hour', pp: 'Needed for an occasional lease agreement: a substitute address, notarised.', pr: 'with notary', k1: 'No middlemen', k2: 'No prepayment', k3: 'Ready in 1 hour', k4: 'InPost 12 zł', pb: 'Order the statement',
+      e5: 'How we work', sth: 'From consultation to card in hand', stp: 'You always know what is happening with your case.',
+      s1: 'Consultation', s1p: 'You describe your situation and we choose the right basis of stay.', s2: 'Document list', s2p: 'You get an exact list, file sizes and fee amounts.', s3: 'Application', s3p: 'We submit a correct set straight away, with no requests for missing items.', s4: 'Card collection', s4p: 'We stay with you until you collect the plastic card.',
+      e6: 'Google reviews', oh: 'What clients say', op: 'Review excerpts, translated and shortened.',
+      r1: 'Residence cards for the whole family. Every deadline kept, support until we got the card.', r2: 'Everything was clear: document list, file sizes, fees and how to apply.', r3: 'A true professional. Explains everything and literally holds your hand.', r4: 'Help with getting married in Poland, step by step, including the court application.', r5: 'I am picky and suspicious and searched long for someone who knows every nuance. Very satisfied.', r6: 'Occasional lease: fast and professional. Recommended.',
+      oa: 'All reviews on Google', ob: '5.0 · 12 reviews',
+      e7: 'Questions', fqh: 'Frequently asked questions',
+      f1: 'Can I use only part of the service?', f1a: 'Yes. We can handle the whole case or just check documents, prepare the application or help before your office visit.',
+      f2: 'Which languages can I consult in?', f2a: 'Polish, Ukrainian and Russian, at the office, by phone or on WhatsApp.',
+      f3: 'Can I pay in instalments?', f3a: 'Yes, payment can be split. We set the details in the contract.',
+      f4: 'I work on a B2B contract, is that a problem?', f4a: 'No. We also help self-employed people, what matters is preparing the documents correctly from the start.',
+      e8: 'Contact', kh: 'Describe your situation and I will reply with a plan', kp: 'Write what the case is about and which city you are in. I reply as soon as possible during working hours.',
+      k_a: 'Phone', k_b: 'Office', k_c: 'Hours', k_cv: 'Mon–Fri 9:00–17:00', ft: 'Residence legalisation · Warsaw', dc: 'Call'
+    }
+  };
+  const F = {
+    pl: { goal: ['Praca', 'Własna firma', 'Rodzina', 'Studia', 'Status UKR', 'Obywatelstwo'], time: ['Do 1 roku', '1–3 lata', '3–5 lat', 'Ponad 5 lat'],
+      hi: 'Dzień dobry, piszę ze strony.', l1: 'Cel', l2: 'W Polsce', end: 'Proszę o konsultację.', wa: 'Dzień dobry, piszę ze strony. Potrzebuję pomocy z legalizacją pobytu.', wa2: 'Dzień dobry, piszę ze strony. Chcę zamówić oświadczenie do najmu okazjonalnego.',
+      open: 'Teraz otwarte', closed: 'Teraz zamknięte, odpiszę rano',
+      R: { cukr: ['Karta pobytu CUKR', 'Dla obywateli Ukrainy ze statusem UKR to często najprostsza droga do karty na 3 lata.', ['Sprawdzimy, czy spełniasz warunki CUKR', 'Lista dokumentów i rozmiary plików', 'Pomoc z wnioskiem i odbiorem karty']],
+        perm: ['Pobyt stały lub rezydent UE', 'Przy dłuższym pobycie warto sprawdzić, czy nie możesz już starać się o pobyt bezterminowy.', ['Liczymy staż i sprawdzamy przerwy w pobycie', 'Dowody dochodu i ubezpieczenia', 'Wniosek przygotowany od razu poprawnie']],
+        cit: ['Obywatelstwo polskie', 'Dobierzemy ścieżkę, czyli nadanie lub uznanie, do Twojego stażu i dokumentów.', ['Sprawdzimy podstawę i wymagany staż', 'Certyfikat językowy i tłumaczenia', 'Wniosek i wsparcie do decyzji']],
+        temp: ['Karta pobytu czasowego', 'Najczęstszy pierwszy krok. Podstawę wybierzemy według Twojej sytuacji.', ['Dobór podstawy: praca, firma, rodzina lub studia', 'Kompletna lista dokumentów', 'Wniosek, opłaty i przygotowanie do wizyty']] } },
+    uk: { goal: ['Робота', 'Власна фірма', 'Сім’я', 'Навчання', 'Статус UKR', 'Громадянство'], time: ['До 1 року', '1–3 роки', '3–5 років', 'Понад 5 років'],
+      hi: 'Добрий день, пишу з сайту.', l1: 'Мета', l2: 'У Польщі', end: 'Прошу консультацію.', wa: 'Добрий день, пишу з сайту. Потрібна допомога з легалізацією.', wa2: 'Добрий день, пишу з сайту. Хочу замовити заяву для оказійного найму.',
+      open: 'Зараз відчинено', closed: 'Зараз зачинено, відповім вранці',
+      R: { cukr: ['Карта побиту CUKR', 'Для громадян України зі статусом UKR це часто найпростіший шлях до карти на 3 роки.', ['Перевіримо, чи виконуєте умови CUKR', 'Список документів і розміри файлів', 'Допомога із заявою та отриманням карти']],
+        perm: ['Сталий побит або резидент ЄС', 'При довшому перебуванні варто перевірити, чи можна вже подаватися на безстрокове перебування.', ['Рахуємо стаж і перевіряємо перерви', 'Докази доходу і страхування', 'Заява одразу підготовлена правильно']],
+        cit: ['Польське громадянство', 'Підберемо шлях, надання або визнання, під ваш стаж і документи.', ['Перевіримо підставу і потрібний стаж', 'Мовний сертифікат і переклади', 'Заява і супровід до рішення']],
+        temp: ['Карта тимчасового побиту', 'Найчастіший перший крок. Підставу підберемо під вашу ситуацію.', ['Вибір підстави: робота, фірма, сім’я або навчання', 'Повний список документів', 'Заява, оплати і підготовка до візиту']] } },
+    ru: { goal: ['Работа', 'Своя фирма', 'Семья', 'Учёба', 'Статус UKR', 'Гражданство'], time: ['До 1 года', '1–3 года', '3–5 лет', 'Больше 5 лет'],
+      hi: 'Здравствуйте, пишу с сайта.', l1: 'Цель', l2: 'В Польше', end: 'Прошу консультацию.', wa: 'Здравствуйте, пишу с сайта. Нужна помощь с легализацией.', wa2: 'Здравствуйте, пишу с сайта. Хочу заказать заявление для оказионального найма.',
+      open: 'Сейчас открыто', closed: 'Сейчас закрыто, отвечу утром',
+      R: { cukr: ['Карта побыту CUKR', 'Для граждан Украины со статусом UKR это часто самый простой путь к карте на 3 года.', ['Проверим, выполняете ли условия CUKR', 'Список документов и размеры файлов', 'Помощь с заявлением и получением карты']],
+        perm: ['Сталый побыт или резидент ЕС', 'При долгом пребывании стоит проверить, можно ли уже подаваться на бессрочное пребывание.', ['Считаем стаж и проверяем перерывы', 'Доказательства дохода и страховки', 'Заявление сразу подготовлено правильно']],
+        cit: ['Польское гражданство', 'Подберём путь, предоставление или признание, под ваш стаж и документы.', ['Проверим основание и нужный стаж', 'Языковой сертификат и переводы', 'Заявление и сопровождение до решения']],
+        temp: ['Карта временного побыту', 'Самый частый первый шаг. Основание подберём под вашу ситуацию.', ['Выбор основания: работа, фирма, семья или учёба', 'Полный список документов', 'Заявление, оплаты и подготовка к визиту']] } },
+    en: { goal: ['Work', 'Own business', 'Family', 'Studies', 'UKR status', 'Citizenship'], time: ['Under 1 year', '1–3 years', '3–5 years', 'Over 5 years'],
+      hi: 'Hello, I am writing from your website.', l1: 'Purpose', l2: 'In Poland', end: 'I would like a consultation.', wa: 'Hello, I am writing from your website. I need help with residence legalisation.', wa2: 'Hello, I am writing from your website. I would like to order a statement for an occasional lease.',
+      open: 'Open now', closed: 'Closed now, I will reply in the morning',
+      R: { cukr: ['CUKR residence card', 'For Ukrainian citizens with UKR status this is often the simplest route to a 3-year card.', ['We check whether you meet the CUKR conditions', 'Document list and file sizes', 'Help with the application and card collection']],
+        perm: ['Permanent residence or EU resident', 'After a longer stay it is worth checking whether you can apply for indefinite residence.', ['We count your stay and check any breaks', 'Proof of income and insurance', 'An application prepared correctly from the start']],
+        cit: ['Polish citizenship', 'We choose the route, granting or recognition, based on your stay and documents.', ['We check the basis and required length of stay', 'Language certificate and translations', 'Application and support until the decision']],
+        temp: ['Temporary residence card', 'The most common first step. We choose the basis for your situation.', ['Choosing the basis: work, business, family or studies', 'A complete document list', 'Application, fees and visit preparation']] } }
+  };
+  const PL = {};
+  document.querySelectorAll('[data-t]').forEach(el => { if (!(el.dataset.t in PL)) PL[el.dataset.t] = el.textContent; });
+  T.pl = PL;
+  const WA = 'https://wa.me/48727832000?text=';
+  let lang = 'pl', g = 0, tm = 1;
+  const o1 = document.getElementById('o1'), o2 = document.getElementById('o2');
+  const pick = () => {
+    const f = F[lang];
+    let k = 'temp';
+    if (g === 4) k = 'cukr';
+    else if (g === 5) k = 'cit';
+    else if (tm === 3) k = 'perm';
+    const [t, p, l] = f.R[k];
+    document.getElementById('rt').textContent = t;
+    document.getElementById('rp').textContent = p;
+    document.getElementById('rl').innerHTML = l.map(x => `<li>${x}</li>`).join('');
+    const msg = `${f.hi}\n${f.l1}: ${f.goal[g]}\n${f.l2}: ${f.time[tm]}\n${t}. ${f.end}`;
+    document.getElementById('rb').href = WA + encodeURIComponent(msg);
+  };
+  const drawOpts = () => {
+    const f = F[lang];
+    o1.innerHTML = f.goal.map((x, i) => `<button type="button" data-i="${i}" class="${i === g ? 'on' : ''}" aria-pressed="${i === g}">${x}</button>`).join('');
+    o2.innerHTML = f.time.map((x, i) => `<button type="button" data-i="${i}" class="${i === tm ? 'on' : ''}" aria-pressed="${i === tm}">${x}</button>`).join('');
+  };
+  o1.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (!b) return; g = +b.dataset.i; drawOpts(); pick(); });
+  o2.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (!b) return; tm = +b.dataset.i; drawOpts(); pick(); });
+  const openState = () => {
+    const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Warsaw' }));
+    const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+    const isOpen = d >= 1 && d <= 5 && m >= 540 && m < 1020;
+    document.getElementById('open').classList.toggle('yes', isOpen);
+    document.getElementById('openT').textContent = isOpen ? F[lang].open : F[lang].closed;
+  };
+  const setLang = l => {
+    lang = l;
+    const d = T[l];
+    document.querySelectorAll('[data-t]').forEach(el => { const v = d[el.dataset.t]; if (v) el.textContent = v; });
+    document.querySelectorAll('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(F[l].wa); });
+    document.querySelectorAll('[data-wa2]').forEach(a => { a.href = WA + encodeURIComponent(F[l].wa2); });
+    document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
+    document.documentElement.lang = l === 'uk' ? 'uk' : l;
+    drawOpts(); pick(); openState();
+  };
+  document.querySelector('.lang').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); });
+  setLang('pl');
+  setInterval(openState, 60000);
+  const hdr = document.getElementById('hdr');
+  addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 10), { passive: true });
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
+  document.querySelectorAll('.rev-in').forEach(el => io ? io.observe(el) : el.classList.add('on'));
+  document.querySelectorAll('.s').forEach(s => s.addEventListener('toggle', () => { if (s.open && matchMedia('(max-width: 760px)').matches) document.querySelectorAll('.s[open]').forEach(o => { if (o !== s) o.open = false; }); }));
+}
+</script>
+</body>
+</html>

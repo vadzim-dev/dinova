@@ -612,6 +612,10 @@ footer a { text-decoration: none; }
   addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 10), { passive: true });
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
   document.querySelectorAll('.rev-in').forEach(el => io ? io.observe(el) : el.classList.add('on'));
+  const sweep = () => document.querySelectorAll('.rev-in:not(.on)').forEach(el => { if (el.getBoundingClientRect().top < innerHeight * 0.96) el.classList.add('on'); });
+  addEventListener('scroll', sweep, { passive: true });
+  addEventListener('resize', sweep);
+  sweep();
   document.querySelectorAll('.s').forEach(s => s.addEventListener('toggle', () => { if (s.open && matchMedia('(max-width: 760px)').matches) document.querySelectorAll('.s[open]').forEach(o => { if (o !== s) o.open = false; }); }));
 }
 </script>

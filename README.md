@@ -1,9 +1,15 @@
 # dinova
 
-One-page site for a consultancy that helps foreigners with residence permits in Warsaw.
+One-page website for a consultancy that helps foreigners with residence permits in Warsaw. [Open the site](https://vadzim-dev.github.io/dinova/)
 
-https://vadzim-dev.github.io/dinova/
+## What it does
 
-Plain HTML, CSS and JavaScript in one file. It has a short quiz that suggests which document to apply for. Available in Polish, Russian, Ukrainian and English.
+- A two-question quiz suggests which document to apply for
+- WhatsApp links for getting in touch
+- Polish, Russian, Ukrainian and English
 
-To run it, open `index.html` in a browser.
+Plain HTML, CSS and JavaScript in one file.
+
+## Run it
+
+No build step, just open `index.html` in a browser.
